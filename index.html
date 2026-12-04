@@ -1,0 +1,222 @@
+
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>THE PERSON - Câu chuyện về tôi</title>
+<style>
+* {margin:0;padding:0;box-sizing:border-box}
+body {
+  font-family: Arial, sans-serif;
+  background:#f3f3f3;
+  color:#222;
+}
+header {
+  background:#111;
+  color:white;
+  text-align:center;
+  padding:25px 10px;
+}
+header h1 {
+  font-family:Georgia,serif;
+  font-size:38px;
+  letter-spacing:4px;
+}
+header p {color:#ccc;margin-top:8px}
+nav {
+  background:#8b1e1e;
+  padding:14px;
+  text-align:center;
+}
+nav a {
+  color:white;
+  text-decoration:none;
+  margin:0 15px;
+  font-weight:bold;
+}
+.container {
+  max-width:1050px;
+  margin:25px auto;
+  padding:15px;
+}
+.tag {
+  color:#a02020;
+  font-weight:bold;
+  margin-bottom:12px;
+}
+.headline {
+  font-family:Georgia,serif;
+  font-size:36px;
+  margin-bottom:15px;
+}
+.subtitle {
+  color:#666;
+  font-size:17px;
+  line-height:1.6;
+}
+.hero {
+  display:grid;
+  grid-template-columns:1.2fr 1fr;
+  gap:25px;
+  margin:25px 0;
+  align-items:center;
+}
+.hero img {
+  width:100%;
+  height:340px;
+  object-fit:cover;
+  border-radius:5px;
+}
+h2 {
+  font-family:Georgia,serif;
+  margin-bottom:15px;
+}
+.article {
+  background:white;
+  padding:25px;
+  margin:20px 0;
+  line-height:1.8;
+  border-radius:5px;
+}
+.article h2 {color:#8b1e1e}
+.grid {
+  display:grid;
+  grid-template-columns:repeat(3,1fr);
+  gap:18px;
+}
+.card {
+  background:white;
+  padding:22px;
+  border-top:4px solid #8b1e1e;
+  line-height:1.7;
+}
+.card h3 {margin-bottom:10px}
+footer {
+  background:#111;
+  color:white;
+  text-align:center;
+  padding:25px;
+  margin-top:35px;
+}
+@media(max-width:700px) {
+  .hero {grid-template-columns:1fr}
+  .grid {grid-template-columns:1fr}
+  .headline {font-size:28px}
+  nav a {margin:0 6px;font-size:13px}
+}
+</style>
+</head>
+
+<body>
+
+<header>
+  <h1>THE PERSON</h1>
+  <p>THE STORY OF MY LIFE | ĐẶC SAN VỀ TÔI</p>
+</header>
+
+<nav>
+  <a href="#home">Trang chủ</a>
+  <a href="#about">Giới thiệu</a>
+  <a href="#hobby">Sở thích</a>
+  <a href="#dream">Ước mơ</a>
+</nav>
+
+<div class="container" id="home">
+
+  <p class="tag">NHÂN VẬT ĐẶC BIỆT • CHÂN DUNG CUỘC SỐNG</p>
+
+  <h1 class="headline">
+    Một hành trình mang tên tôi:
+    Không hoàn hảo nhưng luôn cố gắng
+  </h1>
+
+  <p class="subtitle">
+    Mỗi người đều có một câu chuyện riêng.
+    Đây là câu chuyện về tôi – một người trẻ đang
+    từng ngày trưởng thành, khám phá bản thân
+    và theo đuổi những điều mình mong muốn.
+  </p>
+
+  <div class="hero">
+    <img src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?w=900"
+         alt="Ảnh chân dung minh họa">
+
+    <div>
+      <p class="tag">GÓC NHÌN NHÂN VẬT</p>
+      <h2>Đằng sau một con người bình thường là một thế giới riêng</h2>
+      <p class="subtitle">
+        Tôi không phải là người quá nổi bật hay hoàn hảo.
+        Tôi cũng có những điểm mạnh, điểm yếu và những
+        lúc gặp khó khăn. Nhưng tôi luôn tin rằng chỉ cần
+        không ngừng cố gắng, bản thân sẽ ngày càng tốt hơn.
+      </p>
+    </div>
+  </div>
+
+  <section class="article" id="about">
+    <p class="tag">01 • VỀ TÔI</p>
+    <h2>Tôi là ai?</h2>
+    <p>
+      Xin chào! Tôi là <b>[Tên của bạn]</b>.
+      Tôi hiện đang là học sinh. Tôi là một người có
+      tính cách <b>[tính cách của bạn]</b>.
+      Trong cuộc sống, tôi luôn muốn học hỏi những điều
+      mới, trải nghiệm những điều thú vị và hoàn thiện
+      bản thân mỗi ngày.
+    </p>
+  </section>
+
+  <section id="hobby">
+    <p class="tag">02 • CUỘC SỐNG CỦA TÔI</p>
+    <h2>Những điều làm nên con người tôi</h2>
+    <div class="grid">
+      <div class="card">
+        <h3>♡ Sở thích</h3>
+        <p>Tôi thích nghe nhạc, xem phim, đi du lịch và khám phá những điều mới mẻ.</p>
+      </div>
+      <div class="card">
+        <h3>♡ Tính cách</h3>
+        <p>Tôi luôn cố gắng sống tích cực, chân thành và biết quan tâm đến mọi người.</p>
+      </div>
+      <div class="card">
+        <h3>♡ Quan điểm sống</h3>
+        <p>Hãy sống hết mình, trân trọng hiện tại và không ngừng cố gắng vì tương lai.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="article" id="dream">
+    <p class="tag">03 • TƯƠNG LAI</p>
+    <h2>Ước mơ và những mục tiêu phía trước</h2>
+    <p>
+      Tôi có những ước mơ và mục tiêu riêng cho tương lai.
+      Tôi mong muốn có thể học tập thật tốt, tìm được
+      công việc mình yêu thích và trở thành một người
+      có ích cho gia đình cũng như xã hội.
+      Tôi hiểu rằng con đường phía trước sẽ có nhiều
+      thử thách, nhưng tôi sẽ cố gắng từng ngày để
+      tiến gần hơn đến ước mơ của mình.
+    </p>
+  </section>
+
+  <section class="article">
+    <p class="tag">04 • THÔNG ĐIỆP</p>
+    <h2>Một câu nói dành cho chính mình</h2>
+    <p style="font-size:22px;font-family:Georgia,serif">
+      "Không cần phải trở thành một ai khác,
+      chỉ cần mỗi ngày trở thành phiên bản tốt hơn
+      của chính mình."
+    </p>
+  </section>
+
+</div>
+
+<footer>
+  <h2>THE PERSON</h2>
+  <p>Một trang báo nhỏ – Một câu chuyện lớn.</p>
+  <p>© 2026 | Bản quyền thuộc về [Tên của bạn]</p>
+</footer>
+
+</body>
+</html>
